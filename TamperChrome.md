@@ -1,5 +1,7 @@
 # Want to know how to use *Tamper Chrome*?
 
+If you have any more questions feel free to post [to the group](https://groups.google.com/forum/#!forum/tamper-chrome-help).
+
 ## How to open *Tamper Chrome*?
 1.  **First of all, you need to open Google Chrome DevTools.**
 
