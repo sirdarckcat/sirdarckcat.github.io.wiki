@@ -1,0 +1,24 @@
+# Want to know how to use Tamper Chrome?
+
+## How to open Tamper Chrome?
+1.  *First of all, you need to open Google Chrome DevTools.*
+
+    To do that, open the Chrome menu Chrome menu at the top-right of your browser window, then select More Tools > Developer Tools.
+
+    <!-- image -->
+
+    You can find more help [here](https://developers.google.com/web/tools/chrome-devtools/iterate/inspect-styles/shortcuts?hl=en#accessing-devtools).
+
+1.  *After that, you will find a new tab called "Tamper" at the top-right side, and click on it.*
+
+    <!-- image -->
+
+
+## How to use Tamper Chrome?
+
+### Block / Reroute Requests
+### Request Headers
+### Response Headers
+### Monitor PostMessages
+### Monitor Reflected XSS
+### Replay Requests (Experimental)
