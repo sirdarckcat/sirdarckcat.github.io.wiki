@@ -11,7 +11,7 @@
 
 1.  **After that, you will find a new tab called "Tamper" at the top-right side, and click on it.**
 
-    <!-- image -->
+    ![Tamper menu](https://sirdarckcat.github.io/images/tamper.png)
 
 
 ## How to use Tamper Chrome?
