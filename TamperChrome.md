@@ -78,3 +78,9 @@ When testing for XSS, you can use `<tc-xss>` as an HTML element (it also works a
 ![tcxss](https://sirdarckcat.github.io/images/tcxss.png)
 
 ### Replay Requests (Experimental)
+
+The last tool in *Tamper Chrome* is to replay and modify requests. This is particularly useful because it allows you to modify POST requests including their body (or make POST requests into GET requests), that otherwise would be difficult or impossible.
+
+![replay](https://sirdarckcat.github.io/images/replay.png)
+
+Note that if you modify the request, then a new request will be generated, which in turn you will be allowed to modify. So make sure to leave at least one request unmodified so the requests stop showing up.
