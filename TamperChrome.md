@@ -3,7 +3,7 @@
 ## How to open Tamper Chrome?
 1.  *First of all, you need to open Google Chrome DevTools.*
 
-    To do that, open the Chrome menu Chrome menu at the top-right of your browser window, then select More Tools > Developer Tools.
+    To do that, open the Chrome menu at the top-right of your browser window, then select More Tools > Developer Tools.
 
     <!-- image -->
 
