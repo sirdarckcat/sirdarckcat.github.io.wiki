@@ -16,6 +16,9 @@
 
 ## How to use Tamper Chrome?
 
+Tamper Chrome has 6 different tools which do slightly different things as described below.
+![Start](https://sirdarckcat.github.io/images/start.png)
+
 ### Block / Reroute Requests
 ### Request Headers
 ### Response Headers
