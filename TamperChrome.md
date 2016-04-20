@@ -70,4 +70,11 @@ When activated, it does the following:
 
 
 ### Monitor Reflected XSS
+
+Another very cool feature of *Tamper Chrome* is that it allows you to debug XSS vulnerabilities a bit better.
+
+When testing for XSS, you can use `<tc-xss>` as an HTML element (it also works as an attribute, and as a javascript variable - you can also use `<tamperchrome>` and `<tcxss>`), and *Tamper Chrome* will automatically detect it, and show you where it is and the stack trace from where it was generated. Particularly useful for DOM XSS.
+
+![tcxss](https://sirdarckcat.github.io/images/tcxss.png)
+
 ### Replay Requests (Experimental)
