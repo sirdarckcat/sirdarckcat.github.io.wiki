@@ -50,9 +50,24 @@ This tool will allow you to do just that.
 
 ![Headers](https://sirdarckcat.github.io/images/headers.png)
 
-You can drop a header by clicking on the Trash icon, or copy it's value by clicking on the copy icon.
+You can drop a header by clicking on the *Trash* icon, or copy it's value by clicking on the *Copy* icon. You can add a new header by clicking on the [ *new* ] button.
 
 ### Response Headers
+
+The response headers work exactly the same as the request headers. It allows you to drop, modify or add new headers.
+
+![Response](https://sirdarckcat.github.io/images/response.png)
+
+Very useful for dropping or modifying many security headers like Content-Security-Policy, X-Frame-Options, X-XSS-Protection, etcetera.
+
 ### Monitor PostMessages
+
+Unlike the other tools, this tool is mostly only useful for monitoring websites that use the HTML5 postMessage API.
+
+When activated, it does the following:
+-  It logs every message received on all iframes in the current tab. ![log](https://sirdarckcat.github.io/images/postmessagelog.png)
+-  It sets a breakpoint on every handler that listens to postMessage. ![breakpoint](https://sirdarckcat.github.io/images/postmessage.png)
+
+
 ### Monitor Reflected XSS
 ### Replay Requests (Experimental)
