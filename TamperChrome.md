@@ -1,3 +1,5 @@
+[Tamper Chrome](https://chrome.google.com/webstore/detail/tamper-chrome-extension/hifhgpdkfodlpnlmlnmhchnkepplebkb) is a Chrome extension that allows you to modify HTTP requests on the fly and aid on web security testing. It's similar to Tamper Data, and it works across all operating systems (including Chrome OS).
+
 # Want to know how to use *Tamper Chrome*?
 
 If you have any more questions feel free to post [to the group](https://groups.google.com/forum/#!forum/tamper-chrome-help).
